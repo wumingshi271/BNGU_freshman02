@@ -54,5 +54,6 @@ if __name__ == '__main__':
             cv2.rectangle(img, (x, y), (x + w, y + h), (0, 255, 0), 2)
 
     cv2.imshow('img', img)
+    cv2.imwrite('result.jpg', img)
     cv2.waitKey(0)
     cv2.destroyAllWindows()
